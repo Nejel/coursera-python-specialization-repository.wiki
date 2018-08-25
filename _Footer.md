@@ -1,1 +1,1 @@
-This is custom footer
+[Вернуться в Home](https://github.com/Nejel/coursera-python-specialization-repository/wiki)
