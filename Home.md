@@ -6,7 +6,7 @@
 
 Визуализация
 
-[Кейсы](https://github.com/Nejel/coursera-python-specialization-repository/wiki/cases)
+[Кейсы](https://github.com/Nejel/coursera-python-specialization-repository/wiki/Кейсы)
 
 Литература
 
