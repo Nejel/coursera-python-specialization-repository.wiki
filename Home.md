@@ -13,6 +13,14 @@
 
 ***
 
+Библиотечки: 
+
+* Beautifulsoup4
+
+* re
+
+* 
+
 
 
 ![](https://github.com/Nejel/coursera-python-specialization-repository/blob/master/forwiki/Midori.jpg)
