@@ -15,12 +15,15 @@
 
 Библиотечки: 
 
-* Beautifulsoup4
+* beautifulsoup4
 
-* re
+* numpy
 
-* 
+* selenium 
 
+* bokeh
+
+* keras
 
 
 ![](https://github.com/Nejel/coursera-python-specialization-repository/blob/master/forwiki/Midori.jpg)
