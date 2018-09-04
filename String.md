@@ -1,1 +1,1 @@
-String
+[Strings](https://docs.python.org/3.4/library/string.html)
