@@ -25,5 +25,9 @@
 
 * keras
 
+***
+
+Саундтрек вечера: [New Noise - Refused](https://music.yandex.ru/album/14051/track/144010)
+
 
 ![](https://github.com/Nejel/coursera-python-specialization-repository/blob/master/forwiki/Midori.jpg)
