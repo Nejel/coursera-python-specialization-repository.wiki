@@ -1,6 +1,6 @@
 Dictionary
 
-'''python
+```python
 #словарь
 pins = {'Mike':123, 'Dave':'Noope', 'John':456}
 
@@ -8,4 +8,4 @@ pins = {'Mike':123, 'Dave':'Noope', 'John':456}
 if n in pins.values():
 # проверить наличие элемента в ключах:
 if n in pins.keys():
-'''
+```
